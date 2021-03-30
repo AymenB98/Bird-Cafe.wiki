@@ -1,0 +1,2 @@
+Over the past few weeks we have put out some food for birds to enjoy. This meant that we could take pictures of them with our phones so that code could be tested before we integrate all of the modules together. The same two birds have regularly been visiting our feeder every day and a photo of them can be seen below.
+![20210324_135719](https://user-images.githubusercontent.com/60265156/113025176-8bf69800-917f-11eb-8842-fa242b83e133.jpg)
