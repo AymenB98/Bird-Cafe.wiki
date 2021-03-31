@@ -1,3 +1,6 @@
+Unit tests have been written to ensure that the code works as expected and bugs can be tracked whilst the code is being developed. The results below show the code coverage results for the stats_page.php file. 
+
+
 <header>
 
 <div class="container-fluid">
