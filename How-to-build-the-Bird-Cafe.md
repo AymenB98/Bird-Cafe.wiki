@@ -3,14 +3,14 @@
 ![WikiPicBC](https://user-images.githubusercontent.com/69791092/114303092-35188900-9ac4-11eb-9b49-6fd54ef109f7.png)
 # Hardware
 ## To build your own Bird Cafe you will require:
-* 1 Raspberry Pi with pi-camera I/O (e.g Raspberry Pi 4b)
-* 1 ultrasonic distance sensor
-* 1 Raspberry Pi Camera Module V2
-* 1 5V portable powerbank
-* 1 breadboard
-* 5+  m/f jumper wires
-* 1 330Ω resistor (R1)
-* 1 470Ω resistor (R2)
+* x1 Raspberry Pi with pi-camera I/O (e.g Raspberry Pi 4b)
+* x1 ultrasonic distance sensor
+* x1 Raspberry Pi Camera Module V2
+* x1 5V portable powerbank
+* x1 breadboard
+* x5+  m/f jumper wires
+* x1 330Ω resistor (R1)
+* x1 470Ω resistor (R2)
 
 ## Instructions
 1. To begin setting up your Bird Cafe first make sure your Raspberry Pi is disconnected from all power sources
