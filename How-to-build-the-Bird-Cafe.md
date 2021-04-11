@@ -21,11 +21,22 @@ sudo apt-get-update
 ```
 sudo apt-get-upgrade
 ```
-then open the Raspberry Pi configuration menu:
+then open the Raspberry Pi configuration menu by running:
 ```
 sudo raspi-config
 ```
+Navigate to _5 Interfacing Options_ and hit Enter.
 
+Then hit enter on _P1 Camera_ to enable it, select finish and reboot your Pi.
+
+You can test if this has worked by inputting:
+```
+raspistill -o image.jpg
+```
+to the terminal, this should take a photo and save it as image.jpg.
+
+4. If your camera is set up then once again disconnect your Pi from its power source.
+5. We will now begin to connect the ultrasonic sensor to the Pi
 ![circuitDiagramwbackground](https://user-images.githubusercontent.com/69791092/114303051-e0750e00-9ac3-11eb-9d49-37040a427f2d.png)
 
 
