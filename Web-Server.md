@@ -26,6 +26,10 @@ When following the instructions found at the link at the bottom of this page***,
 
 
 
+![nginx_setup](https://user-images.githubusercontent.com/60265156/114311855-57240280-9ae8-11eb-9e50-027e7a81cf7f.PNG)
+
+
+
 ```
 sudo /etc/init.d/nginx reload
 ```
