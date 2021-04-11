@@ -42,8 +42,7 @@ to the terminal, if it has been set up correctly this will take a photo and save
 7. Connect pin 6 (Ground) to the ground line of the ultrasonic sensor.
 8. Connect pin 12 (GPIO 18) to the trigger pin of the ultrasonic sensor.
 9. For the echo pin we will use a voltage divider to lower the output voltage from the ultrasonic sensor from 5V to 3.3V as this is all GPIO pins will tolerate. To do this, connect the echo pin to R1, then connect the other leg of R1 to both pin 18 (GPIO 24) and R2. Finally connect the other leg of R2 to ground. R1 and R2 do not necessarily need to be 330Ω and 470Ω as all that is important is that the voltage is lowered from 5V to near 3.3V, however, these are standard resistors which will achieve this.
-
-The ultrasonic sensor should now be connected and the hardware setup complete. Jump to the software setup to get your Bird Cafe up and running!
+10. The ultrasonic sensor should now be connected and the hardware setup complete. Jump to the software setup to get your Bird Cafe up and running!
 
 ![circuitDiagramwbackground](https://user-images.githubusercontent.com/69791092/114303051-e0750e00-9ac3-11eb-9d49-37040a427f2d.png)
 
