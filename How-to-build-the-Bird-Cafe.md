@@ -48,6 +48,7 @@ The ultrasonic sensor should now be connected and the hardware setup complete. J
 ![circuitDiagramwbackground](https://user-images.githubusercontent.com/69791092/114303051-e0750e00-9ac3-11eb-9d49-37040a427f2d.png)
 
 Instructions based on: 
+
 https://tutorials-raspberrypi.com/raspberry-pi-ultrasonic-sensor-hc-sr04/
 https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera
 
