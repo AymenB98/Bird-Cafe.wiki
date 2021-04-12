@@ -1,5 +1,5 @@
-# Home
+### Home
 
-# Birds
+### Birds
 
-# Build Instructions
+### Build Instructions
