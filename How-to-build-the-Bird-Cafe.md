@@ -1,8 +1,7 @@
 
 # How to build the Bird Cafe
 ![WikiPicBC](https://user-images.githubusercontent.com/69791092/114303092-35188900-9ac4-11eb-9b49-6fd54ef109f7.png)
-# Hardware
-## To build your own Bird Cafe you will require:
+## Hardware
 * x1 Raspberry Pi with pi-camera I/O (e.g Raspberry Pi 4b)
 * x1 ultrasonic distance sensor
 * x1 Raspberry Pi Camera Module V2
