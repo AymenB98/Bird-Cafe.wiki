@@ -23,8 +23,8 @@ Wrote driver code for camera and ultrasound sensor including:
 
 ### Misc
 * Set up Doxygen for team
-* Wrote Setup: Drivers wiki
-* Wrote hardware wiki
+* Wrote _Setup: Drivers_ wiki
+* Wrote _Hardware_ wiki
 
 3. Alena Larionova GUID: 2235812
 
