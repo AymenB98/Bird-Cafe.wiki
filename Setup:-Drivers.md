@@ -1,9 +1,15 @@
-# Required Packages
-**WiringPi**
+# Drivers
+The drivers are the software interface for the hardware devices - they are the code that lets the camera and the ultrasonic sensor work. Setting these up will require the user to install a couple of packages and then build the code as detailed in this Wiki.
 
-Found at: http://wiringpi.com/download-and-install/
+## Required Packages
+* **WiringPi** - Found at: http://wiringpi.com/download-and-install/
 
- **Raspicam**
+* **Raspicam** - Found at: https://github.com/cedricve/raspicam
 
-Found at: https://github.com/cedricve/raspicam
-## WiringPi
+## Instructions
+If you have WiringPi and Raspicam packages already installed on your Raspberry Pi then you can skip to step X, otherwise follow through all the steps below.
+
+### Installing WiringPi
+1. To install the WiringPi library on
+
+
