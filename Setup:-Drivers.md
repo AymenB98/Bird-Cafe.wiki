@@ -9,7 +9,7 @@ The drivers are the software interface for the hardware devices - they are the c
 * **CMake** - Found at: https://cmake.org/download/
 
 ## Instructions
-If you have WiringPi and Raspicam packages already installed on your Raspberry Pi then you can skip to step X, otherwise follow through all the steps below.
+If you have WiringPi, Raspicam, and CMake packages already installed on your Raspberry Pi then you can skip to step X, otherwise follow through the relevant steps below.
 
 ### Installing WiringPi
 1. To install the WiringPi library on
