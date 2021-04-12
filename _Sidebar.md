@@ -5,4 +5,6 @@
 
 ### [3. Bird Classifier](https://github.com/AymenB98/Bird-Cafe/wiki/How-to-run-the-bird-classification)
 
-### [4. Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
+### [4. Twitter Integration](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter)
+
+### [5. Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
