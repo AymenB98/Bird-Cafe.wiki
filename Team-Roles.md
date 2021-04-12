@@ -44,7 +44,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * Created simplified hardware illustrations for social media
 
 ### Social Media
-* Multiple posts on Facebook, Twitter, and Instagram of work I have been involved with 
+* 4 posts on Facebook, Twitter, and Instagram of work I have been involved with 
 
 ### Misc
 * Set up Doxygen for team
