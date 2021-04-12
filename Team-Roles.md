@@ -1,14 +1,36 @@
 This section will list each team member, their roles, and contributions to the project.
 
-1. Aymen Benylles GUID: 2258021
+## 1. Aymen Benylles GUID: 2258021
+### Software
+Responsible for all of the web development for the project. 
+* _index.php_
+* _stats_page.html_
+* _twitter_upload.py_
+* _UDP.cpp_
+* _UDP.h_
+
+Also wrote unit tests for all of the web code.
+* _index_tests.php_
+* _twitter_upload_test.py_
+
+Helped set timing deadlines for latency analysis.
+
+### Hardware
+* Helped with ultrasound sensor hardware setup
+
+### Misc
+* Setup GitHub repository, Wiki and Pages.
+* Presented initial pitch.
+
+
 
 ## 2. Joe Costello GUID: 2254254
 
 ### Software
 Wrote driver code for camera and ultrasound sensor including:
 * _BirdCam_ and _Ultrasonic_ class files
-* run.cpp
-* relevant CMakeLists.txt
+* _run.cpp_
+* relevant _CMakeLists.txt_
 * Unit tests for _BirdCam_ and _Ultrasonic_ classes
 * Latency analyses of my sections of software
 
