@@ -2,7 +2,29 @@ This section will list each team member, their roles, and contributions to the p
 
 1. Aymen Benylles GUID: 2258021
 
-2. Joe Costello GUID: 2254254
+## 2. Joe Costello GUID: 2254254
+
+### Software
+Wrote driver code for camera and ultrasound sensor including:
+* _BirdCam_ and _Ultrasonic_ class files
+* run.cpp
+* relevant CMakeLists.txt
+* Unit tests for _BirdCam_ and _Ultrasonic_ classes
+* Latency analyses of my sections of software
+
+
+### Hardware
+* Setup physical hardware
+* Created circuit diagram
+* Created simplified hardware illustrations for social media
+
+### Social Media
+* Multiple posts on Facebook, Twitter, and Instagram of work I have been involved with 
+
+### Misc
+* Set up Doxygen for team
+* Wrote Setup: Drivers wiki
+* Wrote hardware wiki
 
 3. Alena Larionova GUID: 2235812
 
