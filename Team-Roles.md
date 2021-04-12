@@ -24,7 +24,7 @@ Wrote driver code for camera and ultrasound sensor including:
 ### Misc
 * Set up Doxygen for team
 * Wrote [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe.wiki.git) wiki
-* Wrote _How to build the Bird Cafe_ wiki
+* Wrote [How to build the Bird Cafe]() wiki
 
 3. Alena Larionova GUID: 2235812
 
