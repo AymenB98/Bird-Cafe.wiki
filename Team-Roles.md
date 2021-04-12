@@ -18,10 +18,13 @@ Helped set timing deadlines for latency analysis.
 ### Hardware
 * Helped with ultrasound sensor hardware setup
 
+### Social Media
+* Made two social media posts to Facebook, Twitter and Instagram.
+
 ### Misc
 * Setup GitHub repository, Wiki and Pages.
+* Added instructions specific to my code in Wiki.
 * Presented initial pitch.
-
 
 
 ## 2. Joe Costello GUID: 2254254
