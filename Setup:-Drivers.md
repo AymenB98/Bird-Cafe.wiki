@@ -97,6 +97,12 @@ make
 ```
 The drivers are now built and ready to run.
 
-
+> Instructions based on:
+>
+> https://github.com/cedricve/raspicam/blob/master/README.md
+>
+> https://cgold.readthedocs.io/en/latest/first-step/installation.html
+>
+> http://wiringpi.com/download-and-install/
 
 
