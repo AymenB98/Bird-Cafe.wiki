@@ -12,6 +12,9 @@ The drivers are the software interface for the hardware devices - they are the c
 If you have WiringPi, Raspicam, and CMake packages already installed on your Raspberry Pi then you can skip to step X, otherwise follow through the relevant steps below.
 
 ### Installing WiringPi
-1. To install the WiringPi library on
+1. To install the WiringPi library on your Raspberry Pi run the following in your terminal:
+```
+sudo apt-get install wiringpi
+```
 
 
