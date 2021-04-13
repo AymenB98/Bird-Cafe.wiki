@@ -8,3 +8,5 @@
 ### [4. Twitter Integration](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter-Script)
 
 ### [5. Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
+
+### [6. Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Running-the-Bird-Cafe)
