@@ -38,7 +38,7 @@ https://qengineering.eu/install-opencv-4.5-on-raspberry-64-os.html
 > * CMakeLists.txt  
 > * COCO_labels.txt
 > * detect.tflite
-**Please note additional files may be required to run additional parts of the Bird-Cafe repo and will be outlined in their respective wiki pages.**
+> **Please note additional files may be required to run additional parts of the Bird-Cafe repo and will be outlined in their respective wiki pages.**
 
 The original code provided in a Code::Blocks implementation is provided by Q-Engineering at:
 https://www.github.com/Qengineering/TensorFlow_Lite_SSD_RPi_32-bits
