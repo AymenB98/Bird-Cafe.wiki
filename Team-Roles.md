@@ -60,4 +60,6 @@ Wrote driver code for camera and ultrasound sensor including:
 > Contribution:
 > > * Function detect_from_picture which takes the image captured from the Pi uses a TensorFlow lite object detection algorithm to determine if the visitor to the bird feeder is a bird.
 > > * Function get_file_contents which assigns the contents of the COCO_labels.txt file so that the objects can be assigned a label based on their detection confidence.
+> > * Latency testing for the object classification function
+> > * Unit testing of the object detection functions and checking for the crucial files required for classification function to work
 > > * Creation of the social media accounts
