@@ -16,6 +16,7 @@ To utilise the object classification code provided in this repository a number o
 
 
 The following are steps that must be followed for the object classification code to work:
+The tutorials for steps 1 and 2 must also be followed as libraries and directories will be set up in specific file paths which are needed for classification to work correctly and for the executable to built correctly.
 
 1. TensorFlow lite must be installed on the Raspberry Pi. This will also require c++ API libraries to be built.
 > * To install TensorFlow lite with c++ API libraries a tutorial by Q-engineering was used and is available online at the following link:
@@ -29,14 +30,15 @@ https://qengineering.eu/install-opencv-4.5-on-raspberry-pi-4.html
 > * **IF USING A 64 bit OS** a tutorial by Q-engineering was used and is available online at the following link:
 https://qengineering.eu/install-opencv-4.5-on-raspberry-64-os.html
 
-3. CMake is also required to build an executable file.
-> * CMake can be installed online: https://cmake.org/download/
-> * Tutorials on using CMake is also available through their documentation: https://cmake.org/cmake/help/v3.20/ 
+3. Download the Bird-Cafe repo
+> * The object classification functions are written into the USsensor.cpp file alongside the Ussensor.h file found in the drivers directory.
+> * Should any modifications be needed to the picture used for classification it can be edited within the Ussensor.cpp file.
 
 4. The following files from the repository are **required** to run the object classification:
 > * CMakeLists.txt  
 > * COCO_labels.txt
 > * detect.tflite
+**Please note additional files may be required to run additional parts of the Bird-Cafe repo and will be outlined in their respective wiki pages.**
 
 The original code provided in a Code::Blocks implementation is provided by Q-Engineering at:
 https://www.github.com/Qengineering/TensorFlow_Lite_SSD_RPi_32-bits
