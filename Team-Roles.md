@@ -52,7 +52,19 @@ Wrote driver code for camera and ultrasound sensor including:
 * Wrote [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) wiki
 * Wrote [Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Running-the-Bird-Cafe) wiki
 
-##3. Alena Larionova GUID: 2235812
+## 3. Alena Larionova GUID: 2235812
+### Software
+Responsible for GUI development 
+* _photoview.cpp_
+* _photoview.h_
+* _window.cpp_
+* _window.h_
+* _main.cpp_
+* _CMakeLists.txt_
+
+### Misc
+* Took notes for the weekly standups
+* 2 Social Media posts on GUI develpoment
 
 ## 4. Jonathan Roarty GUID: 2254735
 > Role: Neural Network classification of images
