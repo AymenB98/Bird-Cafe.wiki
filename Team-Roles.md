@@ -47,6 +47,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * 4 posts on Facebook, Twitter, and Instagram of work I have been involved with 
 
 ### Misc
+* Designed Logo
 * Set up Doxygen for team
 * Wrote [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers) wiki
 * Wrote [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) wiki
