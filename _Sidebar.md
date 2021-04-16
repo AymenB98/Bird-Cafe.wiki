@@ -11,4 +11,4 @@
 
 ### [6. Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Running-the-Bird-Cafe)
 
-### [7. Making the GUI](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
+### [7. Building and Deploying the GUI](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
