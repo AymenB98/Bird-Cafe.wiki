@@ -54,7 +54,7 @@ Wrote driver code for camera and ultrasound sensor including:
 
 3. Alena Larionova GUID: 2235812
 
-##4. Jonathan Roarty GUID: 2254735
+## 4. Jonathan Roarty GUID: 2254735
 > Role: Neural Network classification of images
 
 > Contribution:
