@@ -5,6 +5,10 @@
 This page will outline the marketing for the project.
 The focus of the marketing strategy of our project was advertisement and engagement with interested parties in bird-watching.
 
+Product
+* The name Bird Cafe was chosen for the product to give potential users a desired preconceptions of what the product is: it paints a wholesome picture of somewhere birds come and visit to be fed by the user.  
+* A logo was designed which is simple and recognisable but is representative of the project: it combines a semicolon (a common delimiter in programming languages including C++) to represent the software aspect of the project, and the side profile of a bird, to represent the function of the project - to photograph birds.
+
 Promotion
 * The product has a presence on Github, Facebook, Instagram, Twitter, and YouTube.
 * Each social media account presents a concise description of the project on the home page so our product is immediately clear to a new audience.
