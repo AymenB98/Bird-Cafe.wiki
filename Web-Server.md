@@ -45,11 +45,7 @@ They will get an IP address that looks like:
 ```
 This is permanent so the user does not need to do this every time they wish to access the webpage hosted by this server. The user can enter this in a browser on any device and they will see the following webpage:
 
-
-![webpage](https://user-images.githubusercontent.com/60265156/113185756-c1b68200-924e-11eb-8daa-f41177f06e70.PNG)
-
-
-As you can see, this screengrab was taken on the Raspberry Pi by entering "localhost" into the search bar.
+![image](https://user-images.githubusercontent.com/60265156/115129000-d9756080-9fd9-11eb-9389-3a2a0a4bc7ee.png)
 
 *** This was based on instructions found on: https://www.raspberrypi.org/documentation/remote-access/web-server/nginx.md
 
