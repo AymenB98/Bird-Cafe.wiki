@@ -13,7 +13,7 @@ The deadlines established for each individual module of the code can be seen in 
 
 ![image](https://user-images.githubusercontent.com/60265156/115122804-cb134e80-9fb1-11eb-8e2f-4d3e643127b8.png)
 ![image](https://user-images.githubusercontent.com/60265156/115122776-9c957380-9fb1-11eb-88f4-5dc0b1fae5c3.png)
-![image](https://user-images.githubusercontent.com/60265156/115123052-272aa280-9fb3-11eb-8c8a-80661d19d0b8.png)
+![image](https://user-images.githubusercontent.com/60265156/115124251-23018380-9fb9-11eb-9bf0-959929a1a595.png)
 ![image](https://user-images.githubusercontent.com/60265156/115123530-580bd700-9fb5-11eb-985a-7a17369c1880.png)
 
 ## Bibliography:
