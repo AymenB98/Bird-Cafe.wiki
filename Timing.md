@@ -2,20 +2,19 @@ This project's main focus was its real-time responsiveness, so it was important 
 
 A hard real-time system is one in which the failure to execute code within a set deadline(s) results in total failure of the system, whereas a soft real-time system can still be considered successful even if it sometimes misses deadlines [1][2]. Hard real-time systems tend to be safety-critical, such as airbags, whereas soft real-time systems are not safety related [1][2]. With these definitions, it was clear that we were designing a soft real-time system. If a bird lands, the image is captured and classified, and the Tweet misses the deadline by 2s, the user will not be effected by this. They will still get the full benefit of the product and would likely not notice the delay since it would take there Twitter app time to refresh their timeline anyway.  
 
-In order to perform real-time analysis, we had to carefully establish deadlines which dictated how long we want each module of the code to take. This was quite a flexible process since it is a soft real-time system. 
+Log files were created so that the team could run a lot of tests and get a good data set to study. First, the team performed several tests consecutively when there was no bird in front of the camera. This test was performed 141 times and all of the C++ code modules had a 100% success rate for meeting their deadlines. In order to test the latency of the Twitter script, a toy bird had to be placed at the bird feeder. Less samples had to be taken for this test because of the rate limits associated with the Twitter API (more information on this can be found at https://developer.twitter.com/en/docs/rate-limits). The tests with the bird in front of the camera were performed 86 times and a 99% success rate was recorded. 
 
+The deadlines established for each individual module of the code can be seen in the table below:
 
+| Code Module  | US Sensor Detecting Object (C++) | Camera Taking Photo When Object is Detected (C++) | UDP Transmit (C++) | Twitter Upload (Python) |
+|--------------|----------------------------------|---------------------------------------------------|--------------------|-------------------------|
+| Time (s)     | 1.5                              | 1                                                 |0.5                 |7                        |
+| Success Rate | 100%                             | 100%                                              |100%                |99.9%                    |
 
-
-The web code has been integrated with the bird classification code and the following timing results were found for each module:
-
-| Code Module | Bird Classifier (C++) | UDP Transmit (C++) | Twitter Upload of Plain Text (Python) | Twitter Upload of Image (PHP) |
-|-------------|-----------------------|--------------------|---------------------------------------|-------------------------------|
-| Time (ms)   | 104                   | 95                 | 979                                   | 737                           |
-
-As you can see, the Python code runs far slower than the code in PHP even though it is doing far less work just uploading plain text. Because of this, the decision was made to move to Python, even though the speed difference was not critical to the application. 
-
-This will be updated as other parts of the code are integrated and assessed.
+![image](https://user-images.githubusercontent.com/60265156/115122804-cb134e80-9fb1-11eb-8e2f-4d3e643127b8.png)
+![image](https://user-images.githubusercontent.com/60265156/115122776-9c957380-9fb1-11eb-88f4-5dc0b1fae5c3.png)
+![image](https://user-images.githubusercontent.com/60265156/115123052-272aa280-9fb3-11eb-8c8a-80661d19d0b8.png)
+![image](https://user-images.githubusercontent.com/60265156/115123530-580bd700-9fb5-11eb-985a-7a17369c1880.png)
 
 ## Bibliography:
 
