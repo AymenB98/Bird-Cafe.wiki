@@ -88,3 +88,7 @@ Wrote/contributed to the following pages of the Wiki
 * Team roles page
 * Team management page
 * Social media page
+
+### Misc
+* Installed TensorFlow lite libraries and c++ API
+* Installed OpenCV libraries
