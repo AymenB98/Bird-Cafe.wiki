@@ -3,7 +3,7 @@
 
 ### [2. Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers)
 
-### [3. Bird Classifier](https://github.com/AymenB98/Bird-Cafe/wiki/How-to-run-the-bird-classification)
+### [3. Bird Classifier](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-bird-classification)
 
 ### [4. Twitter Integration](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter-Script)
 
