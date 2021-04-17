@@ -68,11 +68,22 @@ Responsible for GUI development
 * 2 Social Media posts on GUI develpoment
 
 ## 4. Jonathan Roarty GUID: 2254735
-> Role: Neural Network classification of images
+### Role: Neural Network classification of images
 
-> Contribution:
-> > * Function detect_from_picture which takes the image captured from the Pi uses a TensorFlow lite object detection algorithm to determine if the visitor to the bird feeder is a bird.
-> > * Function get_file_contents which assigns the contents of the COCO_labels.txt file so that the objects can be assigned a label based on their detection confidence.
-> > * Latency testing for the object classification function
-> > * Unit testing of the object detection functions and checking for the crucial files required for classification function to work
-> > * Creation of the social media accounts
+### Software:
+* Function detect_from_picture which takes the image captured from the Pi uses a TensorFlow lite object detection algorithm to determine if the visitor to the bird feeder is a bird.
+* Function get_file_contents which assigns the contents of the COCO_labels.txt file so that the objects can be assigned a label based on their detection confidence.
+* Latency testing for the object classification function
+* Unit testing checking for the crucial files required for classification function to work
+
+### Social Media
+* Creation of the social media accounts
+* 2 Posts to social media pages
+* Scriptwriting, design, voice-over, and editing of the Bird Café Version 1.0 release video
+
+### Wiki
+Wrote/contributed to the following pages of the Wiki
+* Bird classification page
+* Marketing page
+* Team roles page
+* Social media page
