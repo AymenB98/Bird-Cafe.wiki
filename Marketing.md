@@ -17,4 +17,4 @@ Physical evidence
 * Evidence of the real-time aspect of the project is available on the Bird Café YouTube page.
 * The Wiki pages for the project cover multiple aspects that are to be followed should people wish to use this repository.
 * This repository has been given a license namely, GNU General Public License v2.0.
-* * Therefore, this repository grants permission for commercial use, modification, distribution, and private use.
+* Therefore, this repository grants permission for commercial use, modification, distribution, and private use.
