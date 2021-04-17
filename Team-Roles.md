@@ -44,7 +44,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * Created simplified hardware illustrations for social media
 
 ### Social Media
-* 4 posts on Facebook, Twitter, and Instagram of work I have been involved with 
+* 5 posts on Facebook, Twitter, Youtube, and Instagram of work I have been involved with 
 
 ### Misc
 * Designed Semicolon-bird Logo
