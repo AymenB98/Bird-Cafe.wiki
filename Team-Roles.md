@@ -86,4 +86,5 @@ Wrote/contributed to the following pages of the Wiki
 * Bird classification page
 * Marketing page
 * Team roles page
+* Team management page
 * Social media page
