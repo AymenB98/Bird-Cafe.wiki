@@ -6,3 +6,4 @@ As you may have already seen on our different social media platforms, this repos
 Our pre-release v0.2 is now available! 🥳 
 
 Full instructions on how to build and run it can be found in the build manual in our sidebar ➡️
+Find more information on our team, marketing strategy, and project development in the rest of our pages 📑 
