@@ -1,10 +1,9 @@
 This section will list each team member, their roles, and contributions to the project.
 
-## 1. Aymen Benylles GUID: 2258021
+## 1. Aymen Benylles (GitHub username: AymenB98) GUID: 2258021
 ### Software
 Responsible for all of the web development for the project. 
 * _index.php_
-* _stats_page.html_
 * _twitter_upload.py_
 * _UDP.cpp_
 * _UDP.h_
@@ -14,6 +13,7 @@ Also wrote unit tests for all of the web code.
 * _twitter_upload_test.py_
 
 Helped set timing deadlines for latency analysis.
+Analysed and wrote up latency test results.
 
 ### Hardware
 * Helped with ultrasound sensor hardware setup
