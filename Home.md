@@ -11,3 +11,14 @@ Our pre-release v0.2 is now available! 🥳
 Full instructions on how to build and run it can be found in the build manual in our sidebar ➡️
 
 Find more information on our team, marketing strategy, and project development in the rest of our pages 📑 
+
+
+## Bibliography
+[1] “Feeding the birds is more popular than ever,” RSPB.org, 16-Mar-2013. [Online]. Available: https://ww2.rspb.org.uk/our-work/rspb-news/news/details.aspx?id=342483#:~:text=More%20people%20are%20putting%20food,at%20least%20once%20a%20week. [Accessed: 18-Apr-2021]. 
+
+[2] “Feeding Birds: When To Feed Garden Birds,” RSPB.org. [Online]. Available: https://www.rspb.org.uk/birds-and-wildlife/advice/how-you-can-help-birds/feeding-birds/when-to-feed-garden-birds/. [Accessed: 18-Apr-2021].
+ 
+[3] “Watching birds: The Birdwatchers' Code,” RSPB.org. [Online]. Available: https://www.rspb.org.uk/birds-and-wildlife/wildlife-guides/birdwatching/the-birdwatchers-code. [Accessed: 18-Apr-2021]. 
+
+[4] “Preventing Bird Diseases Around Your Bird Feeding Table,” RSPB.org. [Online]. Available: https://www.rspb.org.uk/birds-and-wildlife/advice/how-you-can-help-birds/feeding-birds/keep-your-bird-table-healthy/#:~:text=Clean%20and%20wash%20your%20bird,to%20prevent%20droppings%20accumulating%20underneath. [Accessed: 18-Apr-2021]. 
+
