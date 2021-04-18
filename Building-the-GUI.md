@@ -1,26 +1,41 @@
-Before trying to build the Smart Bird cafe make sure you have QT libraries installed, as this is a QT based GUI.
-
+## Before cloning the repository
+Before trying to build the Smart Bird Café make sure you have Qt libraries installed, as this is a Qt based GUI.
 To do this on a Raspberry Pi you can use the apt-get package manager and the following commands in terminal
 ```
 apt-get install qtdeclaritive5-dev-tools
 apt-get install libqwt-qt5-dev
 apt-get install qt5-image-formats-plugin
-
 ```
 This will install the necessary QT libraries for this GUI.
-After cloning this repository, to build the cafe go to the BirdCafe/gui directory in terminal and use the following commands
+Clone this repo onto your own machine, and you can start building the GUI.
+
+## Building
+
+Make sure the the other parts of the bird café are already build before trying to deploy this, as this code does not automatically build the other parts. If the other parts are not built the GUI can build, compile and deploy but it will not be functional. To see instructions, check these wiki pages:
+
+[Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers)
+
+[Classification](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-bird-classification)
+
+[Twitter Integration](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter-Script)
+
+
+After cloning this repository and building the other parts, to build the GUI go to the BirdCafe/gui directory in terminal and use the following commands
 ```
 cmake.
 make
 ```
-and use 
+## Deploying
+Use the command
 ```
 ./smartbirdcafe
 ```
-to run the GUI.
+in terminal (in the same directory) to run the GUI.
 
-The Cafe is now ready to go and can be moved to your feeding table to snap pictures of any birds that visit it.
+The GUI for The Smart Bird Café is now ready to go and can be moved to your feeding table to snap pictures of any birds that visit it.
 
 Make sure that the camera and ultrasonic sensor are pointing where you expect birds to stand, to get the best pictures.
+
+Instructions adapted from https://github.com/berndporr/qwt-example
 
 🐤
