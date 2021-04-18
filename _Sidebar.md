@@ -9,4 +9,4 @@
 
 ### [5. Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
 
-### [6. Building GUI and Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
+### [6. GUI and Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
