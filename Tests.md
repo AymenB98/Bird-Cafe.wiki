@@ -15,3 +15,13 @@ https://docs.python.org/3/library/unittest.html
 
 # Full Integration Tests
 Aside from using unit tests to prevent bugs from finding their way into the code, the team also had to perform an extensive set of tests which tested how all of the modules worked together in the final product. In order to obtain qualitative results, the code had to be run with all of the modules integrated together. For these runs, the end result had to be known so that the success of the test could be reported. For example, several runs of the code were carried out without anything in front of the camera. After that, the code was executed several times with a toy bird in front of the camera. It is worth noting that, as mentioned in the latency analysis section, the code could not be performed too often with the toy bird in front of the camera due to the rate limits associated with the Twitter API (https://developer.twitter.com/en/docs/rate-limits).
+
+# In Situ Tests
+A simple test rig was created from household objects to position the pi, camera, ultrasonic sensor, and battery together on a platform which birds could land on. Although it was a simple test rig it had to provide adequate protection to the electrical components both from birds and from the wind and rain.  
+![PXL_20210413_150259646](https://user-images.githubusercontent.com/69791092/115158953-af2eac00-a088-11eb-87f2-c7056d774f31.jpg)
+
+The rig was positioned outside and stayed there without incident over multiple sessions, ranging from 2-6 hours. The system was found to consume little power when running and only used around half of its 10,000mAh battery in a 6hr session.
+![PXL_20210413_164717077](https://user-images.githubusercontent.com/69791092/115159156-a8546900-a089-11eb-9a73-1a0763f29d04.jpg)
+
+
+![20210416_124749](https://user-images.githubusercontent.com/69791092/115159499-514f9380-a08b-11eb-91c5-5de64a1c3de7.jpg)
