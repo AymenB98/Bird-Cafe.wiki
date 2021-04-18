@@ -27,8 +27,7 @@ Analysed and wrote up latency test results.
 * Added instructions specific to my code in Wiki.
 * Presented initial pitch.
 
-
-## 2. Joe Costello GUID: 2254254
+## 2. Joe Costello (JoMiCos) GUID: 2254254
 
 ### Software
 Wrote driver code for camera and ultrasound sensor including:
@@ -36,14 +35,12 @@ Wrote driver code for camera and ultrasound sensor including:
 * _run.cpp_
 * relevant _CMakeLists.txt_
 * Unit tests for _BirdCam_ and _Ultrasonic_ classes
-* Latency analyses of my sections of software
-
+* Added latency analysis framework for the software
 
 ### Hardware
 * Setup physical hardware
 * Created circuit diagram
 * Created simplified hardware illustrations for social media
-* Built scaffold to safely house components for outdoors tests
 
 ### Social Media
 * 5 posts on Facebook, Twitter, Youtube, and Instagram of work I have been involved with 
@@ -51,10 +48,16 @@ Wrote driver code for camera and ultrasound sensor including:
 ### Misc
 * Designed Semicolon-bird Logo
 * Set up Doxygen for team
-* Wrote [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers) wiki
-* Wrote [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) wiki
-* Contributed to [Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing) wiki
-
+* Produced raw video footage for team videos
+* Wrote:
+    *  [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers) Wiki
+    *  [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) Wiki
+* Contributed to:
+    *  [Home](https://github.com/AymenB98/Bird-Cafe/wiki) Wiki
+    *  [Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing) Wiki
+    *  [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests)
+    *  [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles/)
+    
 ## 3. Alena Larionova GUID: 2235812
 ### Software
 Responsible for GUI development 
