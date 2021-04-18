@@ -4,6 +4,9 @@ Unit tests were utilised to assess the code that had been written for this proje
 
 * _twitter_upload_test.py_ (100% coverage)
 * _index_tests.php_ (67.31% Coverage)
+
+![image](https://user-images.githubusercontent.com/60265156/115162912-199e1700-a09e-11eb-8a47-59ae6b84ead2.png)
+
 * _DriverTests.cpp_
 
 Although the aim was to have as high a coverage result as possible, this was not always possible since, in the case of _index.php_, the code would not compile in the event of certain UDP socket failures, so the lines that addressed these could not be covered.
