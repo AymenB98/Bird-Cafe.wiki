@@ -6,7 +6,12 @@ According to the RSPB, more than half of the households in the UK now feed birds
 
 It is also recommended to keep bird feeders clean by decontaminating them regularly with a 5% disinfectant solution [[4]](https://www.rspb.org.uk/birds-and-wildlife/advice/how-you-can-help-birds/feeding-birds/keep-your-bird-table-healthy/#:~:text=Clean%20and%20wash%20your%20bird,to%20prevent%20droppings%20accumulating%20underneath). This is because over time droppings can accumulate around the feeder and spread disease between birds. To help keep visiting birds happy and healthy, our feeder provides reminders to the user to clean their feeder after a certain number of birds have visited.
  
-Our pre-release v0.2 is now available! 🥳 
+Version 1.0 is now available! 🥳 
+Watch our video below to find out all the latest on it, including a demo of how it works.
+
+
+[![VideoThumbNailBirdCafe](https://user-images.githubusercontent.com/69791092/115165198-ab108780-a0a4-11eb-94ae-0f7cfee76516.png)](https://www.youtube.com/watch?v=Tnj3r2rmuOU)
+
 
 Full instructions on how to build and run it can be found in the build manual in our sidebar ➡️
 
