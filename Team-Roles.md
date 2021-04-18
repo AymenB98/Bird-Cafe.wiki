@@ -42,6 +42,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * Setup physical hardware
 * Created circuit diagram
 * Created simplified hardware illustrations for social media
+* Built scaffold to safely house components for outdoors tests
 
 ### Social Media
 * 5 posts on Facebook, Twitter, Youtube, and Instagram of work I have been involved with 
