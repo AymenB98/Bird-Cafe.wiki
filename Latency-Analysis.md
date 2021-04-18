@@ -4,7 +4,9 @@ A hard real-time system is one in which the failure to execute code within a set
 
 Log files were created so that the team could run a lot of tests and get a good data set to study. First, the team performed several tests consecutively when there was no bird in front of the camera. This test was performed 141 times and all of the C++ code modules had a 100% success rate for meeting their deadlines. The same was done to test the latency of the PHP script which was compiled every time a user refreshes the web page. Due to this being reliant on a wireless connection, the latency results were less consistent than the other code but it still never missed its deadline.
 
-In order to test the latency of the Twitter script, a toy bird had to be placed at the bird feeder. Less samples had to be taken for this test because of the rate limits associated with the Twitter API (more information on this can be found at https://developer.twitter.com/en/docs/rate-limits). The tests with the bird in front of the camera were performed 86 times and a 98.9% success rate was recorded. 
+The length of time the code took to classify an image was also determined. This was done 141 times with no bird in front of the camera and 10 times with a bird in front of it (to avoid exceeding the Twitter rate limit: https://developer.twitter.com/en/docs/rate-limits). For both of these setups, the deadline was met 100% of the time.
+
+In order to test the latency of the Twitter script, a toy bird had to be placed at the bird feeder. Less samples had to be taken for this test because of the rate limits associated with the Twitter API (more information on this can be found at https://developer.twitter.com/en/docs/rate-limits). The tests with the bird in front of the camera were performed 10 times and the Twitter script met its deadline 100% of the time. It is worth noting that this is a significant improvement on v0.2, which used a different way of running the Twitter script from the C++ code. In v0.2, the C++ function system() was used to run the Python script from the command line (http://www.cplusplus.com/reference/cstdlib/system/). This did not work with the GUI, so Python.h was used to run the Python script from the C++ code (more information can be found at the following links: https://docs.python.org/3/c-api/intro.html and https://www.codeproject.com/Articles/820116/Embedding-Python-program-in-a-C-Cplusplus-code) [3][4]. Latency analysis was performed 86 times for the Twitter script execeution time for v0.2 (before the rate limit was exceeded) and all of these runs took longer than the average time recorded for the adapted code with Python.h. The average time for the new Twitter code was 888ms faster than the original method. 
 
 The deadlines established for each individual module of the code can be seen in the table below:
 
@@ -13,11 +15,17 @@ The deadlines established for each individual module of the code can be seen in 
 | Time (s)     | 1.5                              | 1                                                 |0.5                 |0.5                      |
 | Success Rate | 100%                             | 100%                                              |100%                |100%                     |
 
-| Code Module  | Twitter Upload (Python) |
-|--------------|-------------------------|
-| Time (s)     | 7                       |
-| Success Rate | 98.9%                   |
+| Code Module  | Photo Classification (No Bird) (C++) | Photo Classification (Toy Bird) | Twitter Upload (Python) |
+|--------------|--------------------------------------|---------------------------------|-------------------------|
+| Time (s)     | 0.5                                  | 0.5                             | 7                       |
+| Success Rate | 100%                                 | 100%                            | 100%                    |
+ 
+| Code Module  | GUI Start Button (C++) | GUI Stop Button (C++) | GUI Photo Viewer (C++) |
+|--------------|------------------------|-----------------------|------------------------|
+| Time (s)     | 10                     | 10                    | 10                     |
+| Success Rate | 100%                   | 100%                  | 100%                   |
 
+As is seen in the table above, latency analysis was also performed for the GUI elements of the code. The deadlines for the GUI buttons were based on [5], which outlines three different timings for a GUI: 0.1s for the user to feel like the GUI is "instantaneous", 1s to not let the user be distracted, and 10s seconds for the user not to want to do something else while the GUI is loading [5]. From this, the team set deadlines of 10s for each GUI button, and these were passed 100% of the time with 141 samples. The start and stop buttons were also executed within 0.1s 100% of the time. The photo viewer did exceed 0.1s 41.1% of the time, but this was to be expected since a window has to be opened when this button is pressed. Having said that, the maximum time for the photo viewer button was 210ms, still 9.79s below the deadline.  
 
 ![image](https://user-images.githubusercontent.com/60265156/115122804-cb134e80-9fb1-11eb-8e2f-4d3e643127b8.png)
 ![image](https://user-images.githubusercontent.com/60265156/115122776-9c957380-9fb1-11eb-88f4-5dc0b1fae5c3.png)
@@ -31,3 +39,10 @@ The deadlines established for each individual module of the code can be seen in 
 [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9781785480539500032, [Accessed: 11.04.2021].
 
 [2]: D. Abbott, “Chapter 17 ­ linux and real­time,” in _Linux for Embedded and Real­Time Applications (Fourth Edition)_, D. Abbott, Ed., Fourth Edition, Newnes, 2018, pp. 257–270, ISBN: 978­0­12­811277­9. DOI: https://doi.org/10.1016/B978-0-12-811277-9.00017-1. [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9780128112779000171, [Accessed: 11.04.2021].
+
+[3]: A. Mukhopadhyay, _Embedding Python program in a C/C++ code_, Code Project, Sep. 21, 2014, [Online]. Available: https://www.codeproject.com/Articles/820116/Embedding-Python-program-in-a-C-Cplusplus-code, [Accessed: 18.04.2021].
+
+[4]: docs.python.org, _Python/C API Reference Manual_, python.org, Apr. 18, 2021, [Online]. Available: https://docs.python.org/3/c-api/intro.html, [AccessedL 18.04.2021].
+
+[5]: J. Nielson, _Response Times: The 3 Important Limits_, Nielson Norman Group, Jan. 1, 1993, [Online]. Available: https://www.nngroup.com/articles/response-times-3-important-limits/, [Accessed: 18.04.2021].
+Excerpt from the following book: J. Nielsen, _Usability engineering_. Morgan Kaufmann, 1994.
