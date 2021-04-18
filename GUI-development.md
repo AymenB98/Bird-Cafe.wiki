@@ -13,6 +13,12 @@ The final design ended up as below
 
 ![guiv2](https://user-images.githubusercontent.com/67106347/115065996-cdf53d00-9ee6-11eb-926c-71674f6c5851.png)
 
+## Implementation
 
+After the basic design was complete, replicating it in c++ using Qt5 was the next step.
+Using box layouts, push buttons and labels to create the final GUI.
 
+![active_crop](https://user-images.githubusercontent.com/67106347/115142463-c2fef180-a039-11eb-8b94-9d673e8ca224.png)
+![inactive_crop](https://user-images.githubusercontent.com/67106347/115142472-cdb98680-a039-11eb-89b0-4e84696294bd.png)
 
+An added icon for branding was added to the GUI.
