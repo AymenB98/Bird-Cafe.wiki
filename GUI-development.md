@@ -7,9 +7,9 @@ At the start of the project, the team highlighted the desire to be able to run t
 ![guiV1](https://user-images.githubusercontent.com/67106347/115050483-b5c7f280-9ed3-11eb-838e-b923d8035f01.png)
 
 This gave it the basic functionality however some improvements on the design were considered as the project went on.
-Firstly, the deactivation of the start button after use. This prevents the user repeatedly trying to start an already started process. The button is reactivated after the process is stopped using the stop button. 
+Firstly, the deactivation of the start button after use. This prevents the user repeatedly trying to start an already started process. The start button is reactivated after the process is stopped using the stop button. 
 
-Finally, the addition of a very simple photo viewer allowed was added so as to make the Photos more easily accessible, opening them in a separate window.
+Finally, the addition of a very simple photo viewer allowed was added so as to make the most recent bird photo more easily accessible, opening them in a separate window.
 
 The final design can be seen below: 
 
