@@ -23,6 +23,7 @@ Analysed and wrote up latency test results.
 
 ### Misc
 * Setup GitHub repository, Wiki and Pages.
+* Created README.md.
 * Added instructions specific to my code in Wiki.
 * Presented initial pitch.
 
