@@ -18,10 +18,15 @@ Aside from using unit tests to prevent bugs from finding their way into the code
 
 # In Situ Tests
 A simple test rig was created from household objects to position the pi, camera, ultrasonic sensor, and battery together on a platform which birds could land on. Although it was a simple test rig it had to provide adequate protection to the electrical components both from birds and from the wind and rain.  
+
 ![PXL_20210413_150259646](https://user-images.githubusercontent.com/69791092/115158953-af2eac00-a088-11eb-87f2-c7056d774f31.jpg)
 
 The rig was positioned outside and stayed there without incident over multiple sessions, ranging from 2-6 hours. The system was found to consume little power when running and only used around half of its 10,000mAh battery in a 6hr session.
+
 ![PXL_20210413_164717077](https://user-images.githubusercontent.com/69791092/115159156-a8546900-a089-11eb-9a73-1a0763f29d04.jpg)
 
+Test photos were taken outside using the dummy pigeon to check how the camera responded to outdoor light-levels as well as to test how the ultrasonic sensor ran in the noisier outdoor environment. The tests were successful and a clear photo was produced, in which the neural network could identify a bird and uploaded the photo to Twitter.
 
-![20210416_124749](https://user-images.githubusercontent.com/69791092/115159499-514f9380-a08b-11eb-91c5-5de64a1c3de7.jpg)
+
+![birdTweet](https://user-images.githubusercontent.com/69791092/115159913-780ec980-a08d-11eb-9458-67dfeb4e5e4e.jpeg)
+
