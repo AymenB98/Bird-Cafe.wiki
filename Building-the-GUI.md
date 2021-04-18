@@ -11,7 +11,7 @@ Clone this repo onto your own machine, and you can start building the GUI.
 
 ## Building
 
-Make sure the the other parts of the bird café are already build before trying to deploy this, as this code does not automatically build the other parts. If the other parts are not built the GUI can build, compile and deploy but it will not be functional. To see instructions, check these wiki pages:
+Make sure the the other parts of the Bird Café are already built before trying to deploy this, as this code does not automatically build the other parts. If the other parts are not built the GUI can build, compile and deploy but it will not be functional. To see instructions, check these wiki pages:
 
 [Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers)
 
@@ -30,12 +30,12 @@ Use the command
 ```
 ./smartbirdcafe
 ```
-in terminal (in the same directory) to run the GUI.
+in the terminal (in the same directory) to run the GUI.
 
-The GUI for The Smart Bird Café is now ready to go and can be moved to your feeding table to snap pictures of any birds that visit it.
+The GUI for The Smart Bird Café is now ready to go, and can be moved to your feeding table to snap pictures of any birds that visit it.
 
-Make sure that the camera and ultrasonic sensor are pointing where you expect birds to stand, to get the best pictures.
-
-Instructions adapted from https://github.com/berndporr/qwt-example
+To get the best pictures, make sure that the camera and ultrasonic sensor are pointing where you expect birds to stand.
 
 🐤
+
+> Instructions adapted from https://github.com/berndporr/qwt-example
