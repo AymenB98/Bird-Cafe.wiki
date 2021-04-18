@@ -1,5 +1,7 @@
 This Wiki page is discussing the process of GUI development, instructions for how to build the GUI can be found in the build manual.
 
+## Design
+
 At the start of the project, the team highlighted the desire to be able to run the code via a nice, simple GUI instead of from the command line. The three main functions of the GUI were to start the code, stop the code, and allow the viewer to easily view the last photo that the bird feeder took. The preliminary design for the GUI can be seen below:
 
 ![guiV1](https://user-images.githubusercontent.com/67106347/115050483-b5c7f280-9ed3-11eb-838e-b923d8035f01.png)
