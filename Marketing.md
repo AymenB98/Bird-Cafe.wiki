@@ -2,8 +2,7 @@
 
 # Marketing
 
-This page will outline the marketing for the project.
-The focus of the marketing strategy of our project was advertisement and engagement with interested parties in bird-watching.
+This page will outline the marketing for the project. The team covered many mainstream social media platforms in order to get as broad a reach as possible.
 
 Product
 * The name Bird Cafe was chosen for the product to give potential users a desired preconceptions of what the product is: it paints a wholesome picture of somewhere birds come and visit to be fed by the user.  
