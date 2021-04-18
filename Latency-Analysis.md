@@ -2,19 +2,28 @@ This project's main focus was its real-time responsiveness, so it was important 
 
 A hard real-time system is one in which the failure to execute code within a set deadline(s) results in total failure of the system, whereas a soft real-time system can still be considered successful even if it sometimes misses deadlines [1][2]. Hard real-time systems tend to be safety-critical, such as airbags, whereas soft real-time systems are not safety related [1][2]. With these definitions, it was clear that we were designing a soft real-time system. If a bird lands, the image is captured and classified, and the Tweet misses the deadline by 2s, the user will not be effected by this. They will still get the full benefit of the product and would likely not notice the delay since it would take there Twitter app time to refresh their timeline anyway.  
 
-Log files were created so that the team could run a lot of tests and get a good data set to study. First, the team performed several tests consecutively when there was no bird in front of the camera. This test was performed 141 times and all of the C++ code modules had a 100% success rate for meeting their deadlines. In order to test the latency of the Twitter script, a toy bird had to be placed at the bird feeder. Less samples had to be taken for this test because of the rate limits associated with the Twitter API (more information on this can be found at https://developer.twitter.com/en/docs/rate-limits). The tests with the bird in front of the camera were performed 86 times and a 98.9% success rate was recorded. 
+Log files were created so that the team could run a lot of tests and get a good data set to study. First, the team performed several tests consecutively when there was no bird in front of the camera. This test was performed 141 times and all of the C++ code modules had a 100% success rate for meeting their deadlines. The same was done to test the latency of the PHP script which was compiled every time a user refreshes the web page. Due to this being reliant on a wireless connection, the latency results were less consistent than the other code but it still never missed its deadline.
+
+In order to test the latency of the Twitter script, a toy bird had to be placed at the bird feeder. Less samples had to be taken for this test because of the rate limits associated with the Twitter API (more information on this can be found at https://developer.twitter.com/en/docs/rate-limits). The tests with the bird in front of the camera were performed 86 times and a 98.9% success rate was recorded. 
 
 The deadlines established for each individual module of the code can be seen in the table below:
 
-| Code Module  | US Sensor Detecting Object (C++) | Camera Taking Photo When Object is Detected (C++) | UDP Transmit (C++) | Twitter Upload (Python) |
+| Code Module  | US Sensor Detecting Object (C++) | Camera Taking Photo When Object is Detected (C++) | UDP Transmit (C++) | Web Page (PHP)          |
 |--------------|----------------------------------|---------------------------------------------------|--------------------|-------------------------|
-| Time (s)     | 1.5                              | 1                                                 |0.5                 |7                        |
-| Success Rate | 100%                             | 100%                                              |100%                |98.9%                    |
+| Time (s)     | 1.5                              | 1                                                 |0.5                 |0.5                      |
+| Success Rate | 100%                             | 100%                                              |100%                |100%                     |
+
+| Code Module  | Twitter Upload (Python) |
+|--------------|-------------------------|
+| Time (s)     | 7                       |
+| Success Rate | 98.9%                   |
+
 
 ![image](https://user-images.githubusercontent.com/60265156/115122804-cb134e80-9fb1-11eb-8e2f-4d3e643127b8.png)
 ![image](https://user-images.githubusercontent.com/60265156/115122776-9c957380-9fb1-11eb-88f4-5dc0b1fae5c3.png)
 ![image](https://user-images.githubusercontent.com/60265156/115124251-23018380-9fb9-11eb-9bf0-959929a1a595.png)
 ![image](https://user-images.githubusercontent.com/60265156/115123530-580bd700-9fb5-11eb-985a-7a17369c1880.png)
+![image](https://user-images.githubusercontent.com/60265156/115129962-feba9c80-9fe2-11eb-9e7d-08d948635435.png)
 
 ## Bibliography:
 
