@@ -11,7 +11,7 @@ Firstly, the deactivation of the start button after use. This prevents the user 
 
 Finally, the addition of a very simple photo viewer allowed was added so as to make the Photos more easily accessible, opening them in a separate window.
 
-The final design ended up as below 
+The final design can be seen below: 
 
 ![guiv2](https://user-images.githubusercontent.com/67106347/115065996-cdf53d00-9ee6-11eb-926c-71674f6c5851.png)
 
