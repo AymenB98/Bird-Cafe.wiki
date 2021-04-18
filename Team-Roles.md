@@ -66,11 +66,16 @@ Responsible for GUI development
 * _window.cpp_
 * _window.h_
 * _main.cpp_
-* _CMakeLists.txt_
+* _gui/CMakeLists.txt_
 
 ### Misc
 * Took notes for the weekly standups
-* 2 Social Media posts on GUI develpoment
+* 2 Social Media posts on GUI development
+* Wrote GUI wiki pages
+   * [GUI Development](https://github.com/AymenB98/Bird-Cafe/wiki/GUI-development)
+   * [Building the GUI](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
+* Contributed to 
+   * [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles)
 
 ## 4. Jonathan Roarty GUID: 2254735
 ### Role: Neural Network classification of images
