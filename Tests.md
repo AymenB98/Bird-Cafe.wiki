@@ -53,3 +53,4 @@ Test photos were taken outside using the dummy pigeon to check how the camera re
 ![birdTweet](https://user-images.githubusercontent.com/69791092/115159913-780ec980-a08d-11eb-9458-67dfeb4e5e4e.jpeg)
 
 # Conclusion
+In summary, the tests performed on the individual units of software, these modules integrated as a final product, in situ and along with the vast number of tests performed for the latency analysis, there is great confidence in the end product's ability to perform well consistently when other people put it to use. These tests also set up a good platform for future developers to make changes to the software by utilising the unit tests written for this code, as well as writing new ones in the same format if necessary.
