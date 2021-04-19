@@ -12,9 +12,9 @@ Promotion
 * The product has a presence on Github, Facebook, Instagram, Twitter, and YouTube.
 * Each social media account presents a concise description of the project on the home page so our product is immediately clear to a new audience.
 * Posts were made regularly to the social media accounts, advertising current progress as well as introducing the team behind Bird Café.
-* Posts were published with suitable hashtags so as to attract an interested demographic to our social medias.
+* Posts were published with suitable hashtags so as to attract an interested demographic to our social media.
 * Messages were publicly open on all social media accounts so as to allow anyone that was interested in Bird Café to reach out to the team for more information.
-* We used Facebook and Instagram stories to provide minor updates and further audience interaction.
+* Facebook and Instagram stories were used to provide minor updates and further audience interaction.
 
 Physical evidence
 * Evidence of the real-time aspect of the project is available on the Bird Café YouTube page.
