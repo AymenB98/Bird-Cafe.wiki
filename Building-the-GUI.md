@@ -38,7 +38,7 @@ Use the command
 ```
 in the terminal (in the same directory) to run the GUI.
 
-The GUI for The Smart Bird Café is now ready to go, and can be moved to your feeding table to snap pictures of any birds that visit it.
+The GUI for The Smart Bird Café is now ready to go, and the pi can be moved to your feeding table to snap pictures of any birds that visit it.
 
 To get the best pictures, make sure that the camera and ultrasonic sensor are pointing where you expect birds to stand.
 
