@@ -11,3 +11,5 @@ The links for the social media are as follows:
 The main social media page is Twitter where the classified pictures of birds will be uploaded to.
 
 The YouTube channel made for Bird Café will be used to upload evidence of the real-time aspect of the project.
+
+For more information about our marketing/social media strategy then please refer to the [Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing) page of this Wiki.
