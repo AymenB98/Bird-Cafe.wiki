@@ -62,6 +62,7 @@ This latency analysis showed that the system the team designed fulfilled the rea
 [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9781785480539500032, [Accessed: 11.04.2021].
 
 [2]: D. Abbott, “Chapter 17 ­ linux and real-­time,” in _Linux for Embedded and Real­-Time Applications (Fourth Edition)_, D. Abbott, Ed., Fourth Edition, Newnes, 2018, pp. 257–270, ISBN: 978­0­12­811277­9. DOI: https://doi.org/10.1016/B978-0-12-811277-9.00017-1. [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9780128112779000171, [Accessed: 11.04.2021].
+
 [3]: cplusplus.com, _function system_, cplusplus, [Online]. Available: http://www.cplusplus.com/reference/cstdlib/system/, [Accessed: 18.04.2021]
 
 [4]: A. Mukhopadhyay, _Embedding Python program in a C/C++ code_, Code Project, Sep. 21, 2014, [Online]. Available: https://www.codeproject.com/Articles/820116/Embedding-Python-program-in-a-C-Cplusplus-code, [Accessed: 18.04.2021].
