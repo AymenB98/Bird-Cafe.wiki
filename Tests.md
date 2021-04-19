@@ -2,20 +2,23 @@
 
 Unit tests were utilised to assess the code that had been written for this project. The following files were written to perform these tests on individual modules of the code: 
 
-* _twitter_upload_test.py_ (100% coverage)
-* _index_tests.php_ (78.95% coverage when session is closed)
+* _twitter_upload_test.py_
+* _index_tests.php_
 
 ![Screenshot from 2021-04-19 18-24-31](https://user-images.githubusercontent.com/60265156/115277705-836cfe00-a13c-11eb-983a-8287151f81d0.png)
+
+It can be seen from the photo above that the 78.95% of index.php is covered by index_tests.php.
+
 ![Screenshot from 2021-04-19 18-26-58](https://user-images.githubusercontent.com/60265156/115278016-dc3c9680-a13c-11eb-8b0b-ebdbac4abff2.png)
+![Screenshot from 2021-04-19 21-02-05](https://user-images.githubusercontent.com/60265156/115296228-9db1d680-a152-11eb-9cd5-0a00b5d32e42.png)
 
-
-* _DriverTests.cpp_
 
 Although the aim was to have as high a coverage result as possible, this was not always possible since, in the case of _index.php_, the code would not compile in the event of certain UDP socket failures, so the lines that addressed these could not be covered.
 
 PHPUnit was used to perform the unit tests for the PHP script written for the web page (https://phpunit.de/). The Python module _unittest_ was used to perform the unit test for the Python script (https://docs.python.org/3/library/unittest.html).
 
-Tests for the drivers and neural network were run using the gtest testing framework and passed with a 100% success rate
+* _DriverTests.cpp_
+Tests for the drivers and neural network were run using the gtest testing framework and passed with a 100% success rate.
 
 <img width="267" alt="testPassBirdCafe" src="https://user-images.githubusercontent.com/69791092/115161285-c1aee280-a094-11eb-8bfa-71ccf3ff3e1a.PNG">
 
