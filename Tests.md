@@ -3,9 +3,11 @@
 Unit tests were utilised to assess the code that had been written for this project. The following files were written to perform these tests on individual modules of the code: 
 
 * _twitter_upload_test.py_ (100% coverage)
-* _index_tests.php_ (67.31% Coverage)
+* _index_tests.php_ (78.95% coverage when session is closed)
 
-![image](https://user-images.githubusercontent.com/60265156/115162912-199e1700-a09e-11eb-8a47-59ae6b84ead2.png)
+![Screenshot from 2021-04-19 18-24-31](https://user-images.githubusercontent.com/60265156/115277705-836cfe00-a13c-11eb-983a-8287151f81d0.png)
+![Screenshot from 2021-04-19 18-26-58](https://user-images.githubusercontent.com/60265156/115278016-dc3c9680-a13c-11eb-8b0b-ebdbac4abff2.png)
+
 
 * _DriverTests.cpp_
 
