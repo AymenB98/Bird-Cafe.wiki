@@ -36,10 +36,13 @@ As well as timing individual components of the code, it was important that the t
 ![image](https://user-images.githubusercontent.com/60265156/115122804-cb134e80-9fb1-11eb-8e2f-4d3e643127b8.png)
 ![image](https://user-images.githubusercontent.com/60265156/115221357-7979d980-a101-11eb-8f96-d3d3ef380e0f.png)
 ![image](https://user-images.githubusercontent.com/60265156/115124251-23018380-9fb9-11eb-9bf0-959929a1a595.png)
-![image](https://user-images.githubusercontent.com/60265156/115151071-408b2780-a063-11eb-94e7-78cc441de8bf.png)
-![image](https://user-images.githubusercontent.com/60265156/115151486-facf5e80-a064-11eb-914e-ac14a2d1e96f.png)
+![image](https://user-images.githubusercontent.com/60265156/115262846-cde67e80-a12c-11eb-9606-de6ed884ca70.png)
+![image](https://user-images.githubusercontent.com/60265156/115264802-89f47900-a12e-11eb-98ec-b3d587ff1ed2.png)
 ![image](https://user-images.githubusercontent.com/60265156/115151366-75e44500-a064-11eb-99fc-93f2037abcb1.png)
 ![image](https://user-images.githubusercontent.com/60265156/115151449-cb205680-a064-11eb-8479-6fa4701c6cfd.png)
+![image](https://user-images.githubusercontent.com/60265156/115266150-dc826500-a12f-11eb-8604-b099cff4d23a.png)
+![image](https://user-images.githubusercontent.com/60265156/115260531-c0c89000-a12a-11eb-9a92-1e9ce0a8897b.png)
+![image](https://user-images.githubusercontent.com/60265156/115261347-71cf2a80-a12b-11eb-86e8-2ee21615128c.png)
 ![image](https://user-images.githubusercontent.com/60265156/115129962-feba9c80-9fe2-11eb-9e7d-08d948635435.png)
 
 # Conclusion
