@@ -21,8 +21,14 @@ Make sure the the other parts of the Bird Café are already built before trying 
 
 
 After cloning this repository and building the other parts, to build the GUI go to the BirdCafe/gui directory in terminal and use the following commands
+
 ```
-cmake.
+mkdir build
+cd build
+```
+then run cmake and build 
+```
+cmake..
 make
 ```
 ## Deploying
