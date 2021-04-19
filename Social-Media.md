@@ -5,7 +5,7 @@ The links for the social media are as follows:
 
 * Facebook: https://www.facebook.com/smartbirdcafe
 * Instagram: https://www.instagram.com/smartbirdcafe
-* Twitter: https://twitter.com/home
+* Twitter: https://twitter.com/smartbirdcafe
 * YouTube: https://www.youtube.com/channel/UC2x44XXwXz-IrKLxHb7N79A
 
 The main social media page is Twitter where the classified pictures of birds will be uploaded to.
