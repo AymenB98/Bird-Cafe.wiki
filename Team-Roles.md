@@ -1,6 +1,6 @@
 This section will list each team member, their roles, and contributions to the project.
 
-## 1. Aymen Benylles (GitHub username: AymenB98) GUID: 2258021
+## 1. Aymen Benylles (GitHub username: [AymenB98](https://github.com/AymenB98)) GUID: 2258021
 ### Software
 Responsible for all of the web development for the project. 
 * _index.php_
