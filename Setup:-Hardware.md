@@ -33,7 +33,7 @@ You can test if this has worked by inputting:
 ```
 raspistill -o image.jpg
 ```
-to the terminal, if it has been set up correctly this will take a photo and save it as image.jpg.
+to the terminal. If it has been set up correctly this will take a photo and save it as image.jpg.
 
 4. If your camera is set up then once again disconnect your Pi from its power source.
 5. We will now begin to connect the ultrasonic sensor to the Pi, a wiring diagram for the Raspberry Pi 4b can be found at the bottom of this instruction set and is what these instruction are based off. Wire up the pins as follows.
