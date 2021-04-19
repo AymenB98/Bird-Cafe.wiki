@@ -109,10 +109,10 @@ Responsible for GUI development
 
 ### Wiki
 Wrote/contributed to the following pages of the Wiki
-* Bird classification page
-* Marketing page
-* Team roles page
-* Team management page
-* Social media page
+* Bird classification 
+* Marketing 
+* Team roles 
+* Team management
+* Social media 
 
 
