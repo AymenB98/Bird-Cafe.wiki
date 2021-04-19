@@ -10,6 +10,8 @@ It is also recommended to keep bird feeders clean by decontaminating them regula
 
 Version 1.1 is now available! 🥳 
 
+Documentation for this version can be found at the following link: https://aymenb98.github.io/Bird-Cafe/html/index.html.
+
 Watch our video below to find out all the latest on it, including a demo of how it works.
 
 
