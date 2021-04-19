@@ -14,6 +14,9 @@
 
 ### [6. GUI and Running the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Building-the-GUI)
 
+## GUI Design and Development
+### [GUI Development](https://github.com/AymenB98/Bird-Cafe/wiki/GUI-development)
+
 ## Promotion
 ### [1. Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing)
 ### [2. Social Media](https://github.com/AymenB98/Bird-Cafe/wiki/Social-Media)
@@ -26,8 +29,5 @@
 ### [1. Latency Analysis](https://github.com/AymenB98/Bird-Cafe/wiki/Latency-Analysis)
 ### [2. Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests)
 ### [3. Discussion of Project](https://github.com/AymenB98/Bird-Cafe/wiki/Discussion-of-Project)
-
-## GUI Design and Development
-### [GUI Development](https://github.com/AymenB98/Bird-Cafe/wiki/GUI-development)
 
 
