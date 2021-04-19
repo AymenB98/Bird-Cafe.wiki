@@ -40,7 +40,7 @@ Wrote/contributed to the following Wiki pages:
 * [Web Page Screenshots](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Page-Screenshots)
 * [Discussion of Project](https://github.com/AymenB98/Bird-Cafe/wiki/Discussion-of-Project)
 
-## 2. Joe Costello (JoMiCos) GUID: 2254254
+## 2. Joe Costello ([JoMiCos](https://github.com/JoMiCos)) GUID: 2254254
 
 ### Software
 Wrote driver code for camera and ultrasound sensor including:
@@ -76,7 +76,7 @@ Wrote driver code for camera and ultrasound sensor including:
     *  [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests) Wiki
     *  [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles/) Wiki
     
-## 3. Alena Larionova GUID: 2235812
+## 3. Alena Larionova ([alenalarionova](https://github.com/alenalarionova)) GUID: 2235812
 ### Software
 Responsible for GUI development 
 * _photoview.cpp_
@@ -95,7 +95,7 @@ Responsible for GUI development
 * Contributed to 
    * [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles)
 
-## 4. Jonathan Roarty GUID: 2254735
+## 4. Jonathan Roarty ([JonaHubs](https://github.com/JonaHubs)) GUID: 2254735
 ### Role: Neural Network classification of images
 
 ### Software:
