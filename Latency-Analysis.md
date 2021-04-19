@@ -45,8 +45,10 @@ As well as timing individual components of the code, it was important that the t
 ![image](https://user-images.githubusercontent.com/60265156/115261347-71cf2a80-a12b-11eb-86e8-2ee21615128c.png)
 ![image](https://user-images.githubusercontent.com/60265156/115129962-feba9c80-9fe2-11eb-9e7d-08d948635435.png)
 
+It is clear from the graphs above that the most varied sources of latency are the ones which either rely on a physical input (e.g. the click of a button) or an internet connection (UDP socket) which makes sense. 
+
 # Conclusion
-It is clear from this latency analysis that the system the team designed fulfilled the real-time requirements of the application consistently. The validity of these results were due to the vast number of tests performed on each of the modules. The team is confident that the code is ready to be used by others with rare (if any) lapses in real-time performance. 
+It is clear from this latency analysis that the system the team designed fulfilled the real-time requirements of the application consistently. The validity of these results were due to the vast number of tests performed on each of the modules. The team is confident that the code is ready to be used by others with rare (if any) lapses in real-time performance.
 
 *Please note that to run the latency timers in the code, this must be done using ./birdcafe_raspicam in the drivers/build folder, not from the GUI.
 
