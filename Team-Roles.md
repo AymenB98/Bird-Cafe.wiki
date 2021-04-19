@@ -12,8 +12,8 @@ Also wrote unit tests for all of the web code.
 * _index_tests.php_
 * _twitter_upload_test.py_
 
-Helped set timing deadlines for latency analysis.
-Analysed and wrote up latency test results.
+Set timing deadlines for latency analysis.
+Analysed, performed and wrote-up latency tests for all code modules.
 
 ### Hardware
 * Helped with ultrasound sensor hardware setup.
