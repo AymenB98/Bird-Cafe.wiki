@@ -37,6 +37,8 @@ Wrote/contributed to the following Wiki pages:
 * [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests)
 * [Twitter Script](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter-Script)
 * [Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
+* [Web Page Screenshots](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Page-Screenshots)
+* [Discussion of Project](https://github.com/AymenB98/Bird-Cafe/wiki/Discussion-of-Project)
 
 ## 2. Joe Costello (JoMiCos) GUID: 2254254
 
