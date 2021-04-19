@@ -6,11 +6,14 @@ Unit tests were utilised to assess the code that had been written for this proje
 * _index_tests.php_
 
 ![Screenshot from 2021-04-19 18-24-31](https://user-images.githubusercontent.com/60265156/115277705-836cfe00-a13c-11eb-983a-8287151f81d0.png)
+![Screenshot from 2021-04-19 21-19-27](https://user-images.githubusercontent.com/60265156/115298144-fe421300-a154-11eb-9902-c4b6f7edf58c.png)
 
-It can be seen from the photo above that the 78.95% of index.php is covered by index_tests.php.
+It can be seen from the photos above that the 78.95% of index.php is covered by index_tests.php.
 
-![Screenshot from 2021-04-19 18-26-58](https://user-images.githubusercontent.com/60265156/115278016-dc3c9680-a13c-11eb-8b0b-ebdbac4abff2.png)
-![Screenshot from 2021-04-19 21-02-05](https://user-images.githubusercontent.com/60265156/115296228-9db1d680-a152-11eb-9cd5-0a00b5d32e42.png)
+![Screenshot from 2021-04-19 21-14-12](https://user-images.githubusercontent.com/60265156/115297659-5f1d1b80-a154-11eb-8ae7-5390e0900215.png)
+
+
+![Screenshot from 2021-04-19 21-09-42](https://user-images.githubusercontent.com/60265156/115297046-a1922880-a153-11eb-8d12-a1026394cb0e.png)
 
 
 Although the aim was to have as high a coverage result as possible, this was not always possible since, in the case of _index.php_, the code would not compile in the event of certain UDP socket failures, so the lines that addressed these could not be covered.
