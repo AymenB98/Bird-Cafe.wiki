@@ -32,3 +32,7 @@ Find more information on our team, marketing strategy, and project development i
 
 [4] “Preventing Bird Diseases Around Your Bird Feeding Table,” RSPB.org. [Online]. Available: https://www.rspb.org.uk/birds-and-wildlife/advice/how-you-can-help-birds/feeding-birds/keep-your-bird-table-healthy/#:~:text=Clean%20and%20wash%20your%20bird,to%20prevent%20droppings%20accumulating%20underneath. [Accessed: 18-Apr-2021]. 
 
+Video thumbnail image created with assets from: http://clipart-library.com/free/youtube-play-button-transparent-png.html
+
+
+
