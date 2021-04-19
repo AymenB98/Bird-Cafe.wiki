@@ -45,6 +45,9 @@ As well as timing individual components of the code, it was important that the t
 # Conclusion
 It is clear from this latency analysis that the system the team designed fulfilled the real-time requirements of the application consistently. The validity of these results were due to the vast number of tests performed on each of the modules. The team is confident that the code is ready to be used by others with rare (if any) lapses in real-time performance. 
 
+*Please note that to run the latency timers in the code, this must be done using ./birdcafe_raspicam in the drivers/build folder, not from the GUI.
+
+
 # Bibliography:
 
 [1]: A. M. Zambrano, X. Calderón, S. Jaramillo, O. M. Zambrano, M. Esteve, and C. Palau, “3 - community early warning systems,” in _Wireless Public Safety Networks 3_, D. Câmaraand and N. Nikaein, Eds., Elsevier, 2017, pp.39–66, ISBN:978­1­78548­053­9. DOI: https://doi.org/10.1016/B978-1-78548-053-9.50003-2 
@@ -55,7 +58,7 @@ It is clear from this latency analysis that the system the team designed fulfill
 
 [4]: A. Mukhopadhyay, _Embedding Python program in a C/C++ code_, Code Project, Sep. 21, 2014, [Online]. Available: https://www.codeproject.com/Articles/820116/Embedding-Python-program-in-a-C-Cplusplus-code, [Accessed: 18.04.2021].
 
-[5]: docs.python.org, _Python/C API Reference Manual_, python.org, Apr. 18, 2021, [Online]. Available: https://docs.python.org/3/c-api/intro.html, [AccessedL 18.04.2021].
+[5]: docs.python.org, _Python/C API Reference Manual_, python.org, Apr. 18, 2021, [Online]. Available: https://docs.python.org/3/c-api/intro.html, [Accessed: 18.04.2021].
 
 [6]: J. Nielson, _Response Times: The 3 Important Limits_, Nielson Norman Group, Jan. 1, 1993, [Online]. Available: https://www.nngroup.com/articles/response-times-3-important-limits/, [Accessed: 18.04.2021].
 Excerpt from the following book: J. Nielsen, _Usability engineering_. Morgan Kaufmann, 1994.
