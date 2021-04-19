@@ -1,4 +1,4 @@
-Welcome to the Bird-Cafe Wiki!
+## Welcome to the Bird-Cafe Wiki!
 
 As you may have already seen on our different social media platforms, this repository contains the software required to create a smart bird feeder with a Raspberry Pi and some basic electronic components. The aim for this project was to have a bird feeder which could take photos of something that lands/approaches a feeder, reads the image and identifies whether or not a bird has landed. If the picture taken was a bird, a Tweet would be made on behalf of the user to show their Twitter followers their project. Another added feature was to allow the user to look at the bird feeder stats on devices other than the Pi since the Pi may be difficult to access when in use.
 
@@ -6,6 +6,8 @@ According to the RSPB, more than half of the households in the UK now feed birds
 
 It is also recommended to keep bird feeders clean by decontaminating them regularly with a 5% disinfectant solution [[4]](https://www.rspb.org.uk/birds-and-wildlife/advice/how-you-can-help-birds/feeding-birds/keep-your-bird-table-healthy/#:~:text=Clean%20and%20wash%20your%20bird,to%20prevent%20droppings%20accumulating%20underneath). This is because over time droppings can accumulate around the feeder and spread disease between birds. To help keep visiting birds happy and healthy, our feeder provides reminders to the user to clean their feeder after a certain number of birds have visited.
  
+## Latest Version
+
 Version 1.1 is now available! 🥳 
 
 Watch our video below to find out all the latest on it, including a demo of how it works.
