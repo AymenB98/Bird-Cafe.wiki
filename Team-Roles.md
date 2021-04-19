@@ -64,6 +64,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * Added Doxygen to Github pages
 * Produced raw video footage for team videos
 * Helped define latency deadlines
+* Created _Build Manual_ 
 * Wrote:
     *  [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers) Wiki
     *  [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) Wiki
