@@ -16,7 +16,7 @@ Helped set timing deadlines for latency analysis.
 Analysed and wrote up latency test results.
 
 ### Hardware
-* Helped with ultrasound sensor hardware setup
+* Helped with ultrasound sensor hardware setup.
 
 ### Social Media
 * Made two social media posts to Facebook, Twitter and Instagram.
@@ -26,6 +26,16 @@ Analysed and wrote up latency test results.
 * Created README.md.
 * Added instructions specific to my code in Wiki.
 * Presented initial pitch.
+
+### Wiki
+Wrote/contributed to the following Wiki pages:
+* [Home](https://github.com/AymenB98/Bird-Cafe/wiki)
+* [Latency Analysis](https://github.com/AymenB98/Bird-Cafe/wiki/Latency-Analysis)
+* [Results and Discussion](https://github.com/AymenB98/Bird-Cafe/wiki/Results-and-Discussion)
+* [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles)
+* [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests)
+* [Twitter Script](https://github.com/AymenB98/Bird-Cafe/wiki/Twitter-Script)
+* [Web Server](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Server)
 
 ## 2. Joe Costello (JoMiCos) GUID: 2254254
 
@@ -43,7 +53,7 @@ Wrote driver code for camera and ultrasound sensor including:
 * Created simplified hardware illustrations for social media
 
 ### Social Media
-* 5 posts on Facebook, Twitter, Youtube, and Instagram of work I have been involved with 
+* 5 posts on Facebook, Twitter, YouTube, and Instagram of work I have been involved with 
 
 ### Misc
 * Designed Semicolon-bird Logo
