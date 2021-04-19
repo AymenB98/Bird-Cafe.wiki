@@ -1,11 +1,11 @@
-This wiki page will cover the background on the object classification implemented which is used to identify who has visited the bird feeder from an image captured. The object classification used in this project uses Tensorflow lite alongside OpenCV on a Raspberry Pi with 32 bit OS.
+This Wiki page will cover the background on the object classification implemented which is used to identify who has visited the bird feeder from an image captured. The object classification used in this project uses Tensorflow lite alongside OpenCV on a Raspberry Pi with 32 bit OS.
 
 The purposes of using an object classifier to check the image captured of a visitor are the following: 
 1. To identify if the visitor is a bird.
 2. If the visitor is a bird to start the process with will post the picture of the bird on Twitter.
 3. If the visitor is a bird to start the process that updates the daily counter of birds that have visited the bird feeder.
 
-Any website urls provided in this wiki page were tested working as of 09/04/21.
+Any website urls provided in this Wiki page were tested working as of 09/04/21.
 
 To utilise the object classification code provided in this repository a number of steps must be followed prior to its use as the code created requires additional libraries and APIs to be generated. The tutorials on installing the additional packages required as well as the original object classifier code were created by Q-Engineering. Permission was obtained to use their code in this repository.
 
@@ -38,7 +38,7 @@ https://qengineering.eu/install-opencv-4.5-on-raspberry-64-os.html
 > * CMakeLists.txt  
 > * COCO_labels.txt
 > * detect.tflite
-> *  **Please note additional files may be required to run additional parts of the Bird-Cafe repo and will be outlined in their respective wiki pages.**
+> *  **Please note additional files may be required to run additional parts of the Bird-Cafe repo and will be outlined in their respective Wiki pages.**
 
 The original code provided in a Code::Blocks implementation is provided by Q-Engineering at:
 https://www.github.com/Qengineering/TensorFlow_Lite_SSD_RPi_32-bits
