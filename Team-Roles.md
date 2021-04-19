@@ -26,6 +26,7 @@ Analysed and wrote up latency test results.
 * Created README.md.
 * Added instructions specific to my code in Wiki.
 * Presented initial pitch.
+* Created [Projects](https://github.com/AymenB98/Bird-Cafe/projects/1) section of repository.
 
 ### Wiki
 Wrote/contributed to the following Wiki pages:
