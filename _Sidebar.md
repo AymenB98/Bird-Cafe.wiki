@@ -17,6 +17,9 @@
 ## GUI Design and Development
 ### [GUI Development](https://github.com/AymenB98/Bird-Cafe/wiki/GUI-development)
 
+## Web Page Screenshots
+### [Web Page Screenshots](https://github.com/AymenB98/Bird-Cafe/wiki/Web-Page-Screenshots)
+
 ## Promotion
 ### [1. Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing)
 ### [2. Social Media](https://github.com/AymenB98/Bird-Cafe/wiki/Social-Media)
