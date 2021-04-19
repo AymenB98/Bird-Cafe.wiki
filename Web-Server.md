@@ -43,7 +43,7 @@ They will get an IP address that looks like:
 ```
 192.xxx.y.z
 ```
-This is permanent so the user does not need to do this every time they wish to access the webpage hosted by this server. The user can enter this in a browser on any device and they will see the following webpage:
+This is permanent so the user does not need to do this every time they wish to access the web page hosted by this server. The user can enter this in a browser on any device and they will see the following webpage:
 
 ![image](https://user-images.githubusercontent.com/60265156/115129000-d9756080-9fd9-11eb-9389-3a2a0a4bc7ee.png)
 
