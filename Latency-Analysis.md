@@ -14,17 +14,17 @@ The deadlines established for each individual module of the code can be seen in 
 
 | Code Module  | US Sensor Detecting Object (C++) | Camera Taking Photo When Object is Detected (C++) | UDP Transmit (C++) | Web Page (PHP)          |
 |--------------|----------------------------------|---------------------------------------------------|--------------------|-------------------------|
-| Time (s)     | 1.5                              | 1                                                 |0.5                 |0.5                      |
+| Deadline (s) | 1.5                              | 1                                                 |0.5                 |0.5                      |
 | Success Rate | 100%                             | 100%                                              |100%                |100%                     |
 
 | Code Module  | Photo Classification (No Bird) (C++) | Photo Classification (Toy Bird) | Twitter Upload (Python) | Overall Run Deadline |
 |--------------|--------------------------------------|---------------------------------|-------------------------|----------------------|
-| Time (s)     | 0.5                                  | 0.5                             | 7                       | 11.5                 |
+| Deadline (s) | 0.5                                  | 0.5                             | 7                       | 11.5                 |
 | Success Rate | 100%                                 | 100%                            | 100%                    | 100%
  
 | Code Module  | GUI Start Button (C++) | GUI Stop Button (C++) | GUI Photo Viewer (C++) | Web Page (PHP)       |
 |--------------|------------------------|-----------------------|------------------------|----------------------|
-| Time (s)     | 10                     | 10                    | 10                     | 0.5                  |
+| Deadline (s) | 10                     | 10                    | 10                     | 0.5                  |
 | Success Rate | 100%                   | 100%                  | 100%                   | 100%                 |
 
 As is seen in the table above, latency analysis was also performed for the GUI elements of the code. The deadlines for the GUI buttons were based on [6], which outlines three different timings for a GUI: 0.1s for the user to feel like the GUI is "instantaneous", 1s to not let the user be distracted, and 10s seconds for the user not to want to do something else while the GUI is loading [6]. From this, the team set deadlines of 10s for each GUI button, and these were passed 100% of the time with 141 samples. The start and stop buttons were also executed within 0.1s 100% of the time. The photo viewer did exceed 0.1s 41.1% of the time, but this was to be expected since a window has to be opened when this button is pressed. Having said that, the maximum time for the photo viewer button was 210ms, still 9.79s below the deadline. 
@@ -53,7 +53,7 @@ It is clear from this latency analysis that the system the team designed fulfill
 [1]: A. M. Zambrano, X. Calderón, S. Jaramillo, O. M. Zambrano, M. Esteve, and C. Palau, “3 - community early warning systems,” in _Wireless Public Safety Networks 3_, D. Câmaraand and N. Nikaein, Eds., Elsevier, 2017, pp.39–66, ISBN:978­1­78548­053­9. DOI: https://doi.org/10.1016/B978-1-78548-053-9.50003-2 
 [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9781785480539500032, [Accessed: 11.04.2021].
 
-[2]: D. Abbott, “Chapter 17 ­ linux and real­time,” in _Linux for Embedded and Real­Time Applications (Fourth Edition)_, D. Abbott, Ed., Fourth Edition, Newnes, 2018, pp. 257–270, ISBN: 978­0­12­811277­9. DOI: https://doi.org/10.1016/B978-0-12-811277-9.00017-1. [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9780128112779000171, [Accessed: 11.04.2021].
+[2]: D. Abbott, “Chapter 17 ­ linux and real-­time,” in _Linux for Embedded and Real­-Time Applications (Fourth Edition)_, D. Abbott, Ed., Fourth Edition, Newnes, 2018, pp. 257–270, ISBN: 978­0­12­811277­9. DOI: https://doi.org/10.1016/B978-0-12-811277-9.00017-1. [Online]. Available: https://www.sciencedirect.com/science/article/pii/B9780128112779000171, [Accessed: 11.04.2021].
 [3]: cplusplus.com, _function system_, cplusplus, [Online]. Available: http://www.cplusplus.com/reference/cstdlib/system/, [Accessed: 18.04.2021]
 
 [4]: A. Mukhopadhyay, _Embedding Python program in a C/C++ code_, Code Project, Sep. 21, 2014, [Online]. Available: https://www.codeproject.com/Articles/820116/Embedding-Python-program-in-a-C-Cplusplus-code, [Accessed: 18.04.2021].
