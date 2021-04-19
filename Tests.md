@@ -8,7 +8,7 @@ Unit tests were utilised to assess the code that had been written for this proje
 ![Screenshot from 2021-04-19 18-24-31](https://user-images.githubusercontent.com/60265156/115277705-836cfe00-a13c-11eb-983a-8287151f81d0.png)
 ![Screenshot from 2021-04-19 21-19-27](https://user-images.githubusercontent.com/60265156/115298144-fe421300-a154-11eb-9902-c4b6f7edf58c.png)
 
-It can be seen from the photos above that the 78.95% of index.php is covered by index_tests.php.
+It can be seen from the photos above that the 78.95% of index.php is covered by index_tests.php (performed when a session was closed and the web page was not receiving any packets).
 
 ![Screenshot from 2021-04-19 21-14-12](https://user-images.githubusercontent.com/60265156/115297659-5f1d1b80-a154-11eb-8ae7-5390e0900215.png)
 
