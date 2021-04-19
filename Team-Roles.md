@@ -42,32 +42,36 @@ Wrote/contributed to the following Wiki pages:
 
 ### Software
 Wrote driver code for camera and ultrasound sensor including:
-* _BirdCam_ and _Ultrasonic_ class files
+* _BirdCam_ and _Ultrasonic_ class files (except for tensorflow stuff)
 * _run.cpp_
-* relevant _CMakeLists.txt_
 * Unit tests for _BirdCam_ and _Ultrasonic_ classes
+* relevant _CMakeLists.txt_
+* _latencyTimers.h_
 * Added latency analysis framework for the software
 
 ### Hardware
 * Setup physical hardware
 * Created circuit diagram
 * Created simplified hardware illustrations for social media
+* Created test rig for in situ tests
 
 ### Social Media
 * 5 posts on Facebook, Twitter, YouTube, and Instagram of work I have been involved with 
 
 ### Misc
 * Designed Semicolon-bird Logo
-* Set up Doxygen for team
+* Set up and tidied up Doxygen
+* Added Doxygen to Github pages
 * Produced raw video footage for team videos
+* Helped define latency deadlines
 * Wrote:
     *  [Setup: Drivers](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Drivers) Wiki
     *  [How to build the Bird Cafe](https://github.com/AymenB98/Bird-Cafe/wiki/Setup:-Hardware) Wiki
 * Contributed to:
     *  [Home](https://github.com/AymenB98/Bird-Cafe/wiki) Wiki
     *  [Marketing](https://github.com/AymenB98/Bird-Cafe/wiki/Marketing) Wiki
-    *  [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests)
-    *  [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles/)
+    *  [Tests](https://github.com/AymenB98/Bird-Cafe/wiki/Tests) Wiki
+    *  [Team Roles](https://github.com/AymenB98/Bird-Cafe/wiki/Team-Roles/) Wiki
     
 ## 3. Alena Larionova GUID: 2235812
 ### Software
