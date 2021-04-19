@@ -47,5 +47,7 @@ This is permanent so the user does not need to do this every time they wish to a
 
 ![image](https://user-images.githubusercontent.com/60265156/115129000-d9756080-9fd9-11eb-9389-3a2a0a4bc7ee.png)
 
+If you get an error saying the page "Cannot open file", make sure you enable the correct permissions on "official.csv" in the var/www/html folder. This can be done by simply right-clicking on the file, opening "properties" and changing all of the permission options to "Anyone". 
+
 *** This was based on instructions found on: https://www.raspberrypi.org/documentation/remote-access/web-server/nginx.md
 
